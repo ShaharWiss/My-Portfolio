@@ -11,8 +11,8 @@ const NavBar: React.FC = () => {
             sx={{ backgroundColor: '#F0E8E6'}}
         >
             <Toolbar sx={{
-                        py: 2 ,
-                        px: { xs: 2, md: 8 }
+                        py: 1 ,
+                        px: { xs: 6 }
                         }}
             >
                 <Box sx={{
@@ -35,7 +35,6 @@ const NavBar: React.FC = () => {
                         variant="h4"
                         component="div"
                         sx={{ 
-                            flexGrow: 1,
                             letterSpacing: 1.5 , 
                             color: '#000'
                         }}
